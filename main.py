@@ -172,7 +172,7 @@ def update_item(item_id: int, payload: ItemToDo):
 
 @app.delete(
     "/items/{item_id}",
-    status_code=status.HTTP_204_NO_CONTENT
+    status_code=status.HTTP_204_NO_CONTENT,
 )
 def delete_item(item_id: int):
 
